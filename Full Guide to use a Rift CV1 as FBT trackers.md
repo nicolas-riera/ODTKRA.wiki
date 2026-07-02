@@ -17,7 +17,7 @@ What you need :
 
 - **2-4 Oculus Rift Sensors** 
     - 3 is recommended for 360° tracking.
-    - USB extensions may be required depending on where you place them. I recommend getting 3 meters long USB 3.0 extensions (Amazon Basics's one are great), anything longer may require an active USB extension.
+    - USB extensions may be required depending on where you place them. I recommend getting 3 meters long USB 3.0 extensions (Amazon Basics ones are great), anything longer may require an active USB extension.
 
 - Something to attach the controllers to your feet and waist.
     - See below for some examples.
@@ -26,12 +26,12 @@ What you need :
     - **One free HDMI port** on the dedicated GPU.
         - This is necessary for the headset to work.
         - DP to HDMI adapters work.
-        - Note for laptop users : if your laptop has an NVIDIA GPU, open NVIDIA Control Panel → anything related to "PhysiX" and make sure the HDMI port is wired to the NVIDIA GPU, otherwise it won't work.
+        - Note for laptop users: if your laptop has an NVIDIA GPU, open NVIDIA Control Panel → anything related to "PhysiX" and make sure the HDMI port is wired to the NVIDIA GPU, otherwise it won't work.
     - **3-5 free USB ports** depending on the number of sensors.
         - USB 2.0 or USB 3.0 for the headset, it works regardless.
         - USB 3.0 recommended for at least 2 sensors, the rest should be in USB 2.0.
         - USB hubs can work but aren't really recommended for the sensors, getting a USB PCIe card would be better.
-        - Note : you **WILL** have issues if your motherboard have a bad USB controller (i.e. A520 chipset). Getting a USB PCIe card can help but won't fix everything.
+        - Note: you **WILL** have issues if your motherboard has a bad USB controller (i.e. A520 chipset). Getting a USB PCIe card can help but won't fix everything.
 
 - Another VR headset compatible with SteamVR and **not using Meta Horizon Link** (i.e. another Oculus Rift, Oculus Rift S)
     - If you're using a Meta Quest, use something else than Horizon Link, like Steam Link or Virtual Desktop. 
@@ -62,7 +62,7 @@ Meta has made a [detailed blog](https://www.meta.com/blog/oculus-roomscale-tips-
 
 *Pro tip: you can unscrew the sensor from its feet to have a much smaller footprint and attach it to something else (I personally used double-sided tape).*
 
-### <u>Tapping up the proximity sensor on the headset</u>
+### <u>Taping up the proximity sensor on the headset</u>
 
 One step to keep the headset awake is to tape the proximity sensor, so the headset thinks you're wearing it.
 
@@ -95,7 +95,7 @@ Be careful if you plan to do any hardware modification to the controllers.
 - [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) (obviously).
 - [Meta Horizon Link](https://oculus.com/setup).
 - [OculusDash-ODTKRA Switcher](https://github.com/nicolas-riera/OculusDash-ODTKRA_Switcher/releases/latest).
-    - The switcher will come handy, as you need OculusDash to do the sensor setup and having ODTKRA as OculusDash will make it start automatically and prevent the headset from rendering anything.
+    - The switcher will come in handy, as you need OculusDash to do the sensor setup and having ODTKRA as OculusDash will make it start automatically and prevent the headset from rendering anything.
     - **IMPORTANT : Meta Horizon Link has to be installed in the default path (`C:\Program Files\Meta Horizon`) for the switcher and ODTKRA to work.**
 - [Oculus Touch Steam Link](https://github.com/mm0zct/Oculus_Touch_Steam_Link/releases/latest).
 - [Space Calibrator](https://store.steampowered.com/app/3368750/Space_Calibrator/) (download the Steam version).
@@ -108,7 +108,7 @@ If it does, you can close them and continue the guide.
 
 ### <u>Set up the Oculus Rift CV1</u>
 
-- Install Meta Horizon Link (***very recommended installing it in the default path***).
+- Install Meta Horizon Link (***highly recommended installing it in the default path***).
 - Log in to your Meta Account.
 - At the top, there should be a blue banner asking you to set up your Rift, click on it.
 - Follow with the setup, as usual (controller pairing, sensor setup, guardian boundary...). You are done with the setup when you reach the dashboard.
@@ -142,7 +142,7 @@ You have 2 ways to use ODTKRA :
     - You will need to set OculusDash back if you happen to need to do a sensor setup
 - Run it once
     - It will automatically set ODTKRA as OculusDash so it starts automatically
-    - Note : running it again will set OculusDash back
+    - Note: running it again will set OculusDash back
 
 ### <u>Set up Oculus Touch Steam Link</u>
 
@@ -152,17 +152,17 @@ You have 2 ways to use ODTKRA :
     - It should look like this :
         ```text
         └── SteamVR/
-        └── drivers/
-            └── OculusTouchLink/
-                ├── bin/
-                ├── resources/
-                ├── config.dat
-                ├── driver.vrdrivermanifest
-                ├── ovr_dummy.exe
-                └── ovr_test.exe
+            └── drivers/
+                └── OculusTouchLink/
+                    ├── bin/
+                    ├── resources/
+                    ├── config.dat
+                    ├── driver.vrdrivermanifest
+                    ├── ovr_dummy.exe
+                    └── ovr_test.exe
         ```
 
-(skip these steps if you don't want to use your Touch controllers are FBT trackers)
+(skip these steps if you don't want to use your Touch controllers as FBT trackers)
 - Start `ovr_test.exe`
     - You should be greeted by this :  
         <img src="img/FBT%20Guide/ovr_test_example.png" width="300">
@@ -171,6 +171,16 @@ You have 2 ways to use ODTKRA :
 - Set `Prediction latency (ms)` to `0.0`.
     - You can adjust this value as you may want, but I find `0.0` to be good.
 - Close the window when done.
+
+- Open a command prompt
+- Type the following command :
+
+```bash
+"C:\Program Files (x86)\Steam\steamapps\common\SteamVR\bin\win64\vrpathreg adddriver C:\'Program Files (x86)'\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink"
+``` 
+*(adapt the SteamVR path if needed).*
+
+If nothing happens after pressing on Enter, that's normal.
 
 Now you can launch everything in the following order, and you will see Vive trackers floating in space :
 
@@ -191,7 +201,7 @@ SteamVR (with your main headset) -> Space Calibrator -> Meta Horizon Link (this 
 - Now slowly do 8-pattern (or ∞-pattern) figures in the air during the calibration ends.
     - Those figures should be big, and you should move around a bit in your room while doing it.
     - Use both your wrist and your arm.
-    - Make sure that neither your main headset's controller and the CV1 Touch loose tracking while doing the calibration.
+    - Make sure that neither your main headset's controller nor the CV1 Touch lose tracking while doing the calibration.
 
 When the calibration ends, voilà!, your Rift CV1 controllers should show up in the correct place, and you're ready to enjoy then in compatible games!
 
@@ -199,4 +209,119 @@ When the calibration ends, voilà!, your Rift CV1 controllers should show up in 
 
 Ok, that's cool, but it's really annoying to launch and close everything manually ***EVERY*** time... or it is only me.... anyway, I made automated scripts so you can launch and close everything with one if not zero click.
 
-(this is a work in progress)
+The setup is a bit annoying, but when it is set up, it's very painless to start and stop everything.
+
+### <u>Disable automatic start of OVRService</u>
+
+To properly and fully start and stop Meta Horizon Link, we have to start and stop its service so it doesn't run in the background, which can cause issues.
+
+The first thing to do is to disable the automatic start of the service.  
+*Note: this is reset when you update and/or reinstall Meta Horizon Link.*
+
+- Open Services.
+- Find `Oculus VR Runtime Service`.
+- Double-click on it.
+- On `Startup type`, set it to `Manual.
+- Click on `OK`.
+
+### <u>Give yourself permission to start/stop OVRService</u>
+
+- Download [`allow OVRService manipulation.ps1`](https://nicalay2.fr/depot/ps1%20scripts%20for%20Rift%20CV1%20FBT%20guide/allow%20OVRService%20manipulation.ps1)
+- Open it with something like notepad.
+- On line 7 (`$userName`), replace `YOUR_USERNAME_HERE!!!!!!!!!!!!!!!!!` with... your username
+    - If you don't know what it is, go in `C:\Users` and look at your user's folder name.
+- Save and exit.
+- Open a PowerShell window **with administrator rights**
+- Go in the folder where the .ps1 file is located : 
+    ```powershell
+    cd C:\Users\YOUR_USERNAME_HERE\Downloads
+    ```
+- Execute the script :
+    ```powershell
+    & '.\allow OVRService manipulation.ps1'
+    ```
+
+<img src="img/FBT%20Guide/service_powershell_example.png" width="600">
+
+### <u>Set up the start and stop scripts</u>
+
+- Download the [StartCV1FBT.ps1](https://nicalay2.fr/depot/ps1%20scripts%20for%20Rift%20CV1%20FBT%20guide/StartCV1FBT.ps1) and [StopCV1FBT.ps1](https://nicalay2.fr/depot/ps1%20scripts%20for%20Rift%20CV1%20FBT%20guide/StopCV1FBT.ps1) scripts.
+    - You can also download [RestartCV1FBT.ps1](https://nicalay2.fr/depot/ps1%20scripts%20for%20Rift%20CV1%20FBT%20guide/RestartCV1FBT.ps1) to quickly restart everything during a session if you have USB issues like me.
+- Put those files in `\SteamVR\drivers\OculusTouchLink`.
+    - It should look like this now :
+        ```text
+            └── SteamVR/
+                └── drivers/
+                    └── OculusTouchLink/
+                        ├── bin/
+                        ├── resources/
+                        ├── config.dat
+                        ├── driver.vrdrivermanifest
+                        ├── ovr_dummy.exe
+                        ├── ovr_test.exe
+                        ├── RestartCV1FBT.ps1 (optional)
+                        ├── StartCV1FBT.ps1
+                        └── StopCV1FBT.ps1
+                        
+        ```
+
+---
+
+In whatever most convenient folder you want (Desktop, Start Menu...), do this **for each** .ps1 file :
+
+```text
+Right-click → New → Shortcut
+```
+
+| Name | Location |
+| :--- | :--- |
+| **StartCV1FBT** | `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink\StartCV1FBT.ps1"` |
+| **StopCV1FBT** | `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink\StopCV1FBT.ps1"` |
+| **RestartCV1FBT** | `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink\RestartCV1FBT.ps1"` |
+
+You can, optionally, use the following icons I made for the shortcuts. Save them and apply them on the shortcuts.
+
+| Script | Icon |
+| :--- | :---: |
+| **StartCV1FBT** | <img src="img/FBT%20Guide/script%20icons/start.ico" width="128"> |
+| **StopCV1FBT** | <img src="img/FBT%20Guide/script%20icons/stop.ico" width="128"> |
+| **RestartCV1FBT** | <img src="img/FBT%20Guide/script%20icons/restart.ico" width="128"> |
+
+At this point, running the shortcuts should automatically start everything minimized, stop everything and restart properly everything.
+
+### <u>Make it even more automatic!!!</u>
+
+- Download [OpenVR Autostarter](https://github.com/dreiekk/OpenVR-Autostarter).
+- Install it.
+    - Note: it may not install properly, see [this comment](https://github.com/dreiekk/OpenVR-Autostarter/issues/13#issuecomment-2292347318).
+- When opening it, you are greeted by this : 
+    <img src="img/FBT%20Guide/autostarter_main.png" width="500">
+
+Start automatically when SteamVR starts :
+- Click on New.
+- Give it a name (i.e. Start CV1 FBT).
+- Set `when VR runtime starts` to `start program`.
+- Set `when VR runtime stops` to `do nothing`.
+- Set `Program Path / URL` to `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`.
+- Set `(optional) start program with arguments`to `-WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink\StartCV1FBT.ps1"`.
+- Enable `start program minimized`.
+- Save.
+
+Stop automatically when SteamVR stops :
+- Click on New.
+- Give it a name (i.e. Stop CV1 FBT).
+- Set `when VR runtime starts` to `do nothing`.
+- Set `when VR runtime stops` to `start program`.
+- Set `Program Path / URL` to `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`.
+- Set `(optional) start program with arguments`to `-WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\OculusTouchLink\StopCV1FBT.ps1"`.
+- Enable `start program minimized`.
+- Save.
+
+<img src="img/FBT%20Guide/autostarter_edit_task.png" width="400">
+
+- Close Autostarter.
+
+***Congratulations, you are fully good to go!!!!***  
+At this point, you just need to start SteamVR and things will just start without any input from yourself (or with one click if you chose so). Same if you decide to stop SteamVR.
+
+Thanks for reading my guide and have fun in VR!
