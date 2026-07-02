@@ -39,7 +39,8 @@ Moreover, Meta Horizon Link has the tendency to automatically disable that setti
 
 This refresh has to be as less disturbing to the user as possible, while being functional. This fork has the following behavior :
 
-- A refresh is triggered every 9 minutes if there isn't any user interaction (keyboard/mouse). *<small>Note: the first refresh will wait a 15 seconds idle before triggering.</small>*
+- A refresh is triggered every 9 minutes if there isn't any user interaction (keyboard/mouse).   
+*Note: the first refresh will wait a 15 seconds idle before triggering.*
 - If there's a user interaction at some point :
     - The program will try to do an anticipated refresh if there isn't any user interaction for more than a minute and if the scheduled refresh is in less than 5 minutes.
     - If it reaches the 10 minutes mark while the user is still interacting, it will trigger a refresh regardless to avoid the headset going into sleep mode.
