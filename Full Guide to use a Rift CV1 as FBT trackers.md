@@ -81,7 +81,7 @@ I will include a few examples here, taken from Driver4VR's discord :
 | :---: | :--- |
 | <img src="img/FBT%20Guide/Touch%20attachments/1.jpg" width="120"> | .casserole |
 | <img src="img/FBT%20Guide/Touch%20attachments/2.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/6.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/3.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/4.png" width="120"> | litesubspace |
-| <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"> | omyf |
+| <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/9.jpg" width="120"> | omyf |
 | <img src="img/FBT%20Guide/Touch%20attachments/7.jpg" width="120"> | fiddlestyx. |
 | <img src="img/FBT%20Guide/Touch%20attachments/8.png" width="120"> | milkgalaxy |
 
