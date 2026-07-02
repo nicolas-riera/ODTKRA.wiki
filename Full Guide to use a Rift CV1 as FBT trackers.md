@@ -294,7 +294,7 @@ At this point, running the shortcuts should automatically start everything minim
 - Download [OpenVR Autostarter](https://github.com/dreiekk/OpenVR-Autostarter).
 - Install it.
     - Note: it may not install properly, see [this comment](https://github.com/dreiekk/OpenVR-Autostarter/issues/13#issuecomment-2292347318).
-- When opening it, you are greeted by this : 
+- When opening it, you are greeted by this :   
     <img src="img/FBT%20Guide/autostarter_main.png" width="500">
 
 Start automatically when SteamVR starts :
