@@ -38,14 +38,14 @@ What you need :
 
 ## Setting up the hardware
 
-### Plugging cables
+### <u>Plugging cables</u>
 
 - Plug the headset cable on your PC, with the HDMI cable on your dedicated GPU.
 - Plug your sensors on USB ports.
     - As said previously, 2 sensors should be on USB 3.0 ports and the rest on USB 2.0 ports.
         - If you have any USB issues, try different combinations to see what works the best for you.
 
-### Placing the cameras
+### <u>Placing the cameras</u>
 
 Now that part entirely depends on your room's layout, how many sensors you have, your furniture and your play space.  
 What you want to do is to maximize coverage by spacing the sensors as much as possible and want to point the sensors down so they see the floor.
@@ -61,7 +61,7 @@ Meta has made a [detailed blog](https://www.meta.com/blog/oculus-roomscale-tips-
 
 *Pro tip: you can unscrew the sensor from its feet to have a much smaller footprint and attach it to something else (I personally used double-sided tape).*
 
-### Tapping up the proximity sensor on the headset
+### <u>Tapping up the proximity sensor on the headset</u>
 
 One step to keep the headset awake is to tape the proximity sensor, so the headset thinks you're wearing it.
 
@@ -69,7 +69,7 @@ I personally taped a piece of paper on the headset to make sure it properly dete
 
 This step alone won't be enough to keep the headset awake as it will be stationary, but ODTKRA is here for that.
 
-### Attaching the Touch controllers
+### <u>Attaching the Touch controllers</u>
 
 *Skip this if you don't want to use them as FBT trackers*
 
@@ -89,7 +89,7 @@ Be careful if you plan to do any hardware modification to the controllers.
 
 ## Setting up the software
 
-### Requirements
+### <u>Requirements</u>
 
 - [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) (obviously).
 - [Meta Horizon Link](https://oculus.com/setup).
@@ -99,13 +99,13 @@ Be careful if you plan to do any hardware modification to the controllers.
 - [Oculus Touch Steam Link](https://github.com/mm0zct/Oculus_Touch_Steam_Link/releases/latest).
 - [Space Calibrator](https://store.steampowered.com/app/3368750/Space_Calibrator/) (download the Steam version).
 
-### Set up SteamVR
+### <u>Set up SteamVR</u>
 
 Make sure SteamVR and Space Calibrator are both working with your main headset before continuing.
 
 If it does, you can close them and continue the guide.
 
-### Set up the Oculus Rift CV1
+### <u>Set up the Oculus Rift CV1</u>
 
 - Install Meta Horizon Link (***very recommended installing it in the default path***).
 - Log in to your Meta Account.
@@ -122,14 +122,14 @@ If it does, you can close them and continue the guide.
 
 If you have a third Touch controller, don't forget to pair a new device → VR Object.
 
-### Set up Meta Horizon Link
+### <u>Set up Meta Horizon Link</u>
 
 - A few things have to be changed in Meta Horizon Link Settings:
     - In General, enable Unknown Sources.
     - In Developer, disable automatic updates.
         - Updates do not bring any useful improvements to the Rift CV1 and can break a few things here.
 
-### Set up ODTKRA
+### <u>Set up ODTKRA</u>
 
 You have 2 ways to use ODTKRA :
 - Use the switcher (recommended, and required for the automation scripts, which this guide will focus on).
@@ -143,7 +143,7 @@ You have 2 ways to use ODTKRA :
     - It will automatically set ODTKRA as OculusDash so it starts automatically
     - Note : running it again will set OculusDash back
 
-### Set up Oculus Touch Steam Link
+### <u>Set up Oculus Touch Steam Link</u>
 
 - Download Oculus Touch Steam Link, zip or 7z doesn't really matter.
 - Extract the archive
@@ -177,7 +177,7 @@ Now you can launch everything in the following order, and you will see Vive trac
 SteamVR (with your main headset) -> Space Calibrator -> Meta Horizon Link (this should launch ODTKRA, otherwise launch it manually) -> ovr_test.exe
 ``` 
 
-### Calibrating with Space Calibrator
+### <u>Calibrating with Space Calibrator</u>
 
 - Go in Space Calibrator, either in the SteamVR dashboard or on your desktop.
 - At the top left, select one of your two controllers of your main headset (or the headset itself).
