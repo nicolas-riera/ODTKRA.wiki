@@ -76,7 +76,7 @@ This step alone won't be enough to keep the headset awake as it will be stationa
 
 There are different ways to attach the controllers on yourself. You can use shoes, belts or even Vive tracker straps.
 
-I will include a few examples here, taken from Driver4VR's discord :
+I will include a few examples here, mostly taken from Driver4VR's discord :
 
 | Image | Source |
 | :---: | :--- |
@@ -85,6 +85,17 @@ I will include a few examples here, taken from Driver4VR's discord :
 | <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/9.jpg" width="120"> | omyf |
 | <img src="img/FBT%20Guide/Touch%20attachments/7.jpg" width="120"> | fiddlestyx. |
 | <img src="img/FBT%20Guide/Touch%20attachments/8.png" width="120"> | milkgalaxy |
+| <img src="img/FBT%20Guide/Touch%20attachments/11.jpg" width="120"> | ruevr. |
+| <img src="img/FBT%20Guide/Touch%20attachments/12.jpg" width="120"> | _vickers_ |
+| <img src="img/FBT%20Guide/Touch%20attachments/13.jpg" width="120"> | pixel4441 |
+| <img src="img/FBT%20Guide/Touch%20attachments/10.jpg" width="120"> | lillilkg |
+| <img src="img/FBT%20Guide/Touch%20attachments/14.png" width="120"> | gregdriver |
+| <img src="img/FBT%20Guide/Touch%20attachments/15.png" width="120"> | hexarose |
+| <img src="img/FBT%20Guide/Touch%20attachments/16.png" width="120"> | Myself, nicolas-riera |
+| <img src="img/FBT%20Guide/Touch%20attachments/17.png" width="120"> | m1st1e |
+| <img src="img/FBT%20Guide/Touch%20attachments/18.jpg" width="120"> | mackandelius |
+| <img src="img/FBT%20Guide/Touch%20attachments/19.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/20.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/21.jpg" width="120"> | jpwinks |
+
 
 Be careful if you plan to do any hardware modification to the controllers.
 
