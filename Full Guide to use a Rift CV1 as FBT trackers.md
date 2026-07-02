@@ -197,4 +197,6 @@ When the calibration ends, voilà!, your Rift CV1 controllers should show up in 
 
 Ok, that's cool, but it's really annoying to launch and close everything manually ***EVERY*** time... or it is only me.... anyway, I made automated scripts so you can launch and close everything with one if not zero click.
 
-(this is a work in progresss)
+(this is a work in progress)
+
+[test, do not click pls](ps1%20scripts%20for%20FBT%20guide/allow%20OVRService%20manipulation.ps1)
