@@ -52,7 +52,7 @@ What you want to do is to maximize coverage by spacing the sensors as much as po
 
 I personally have quite a small room and don't have as much flexibility as I wanted, but this is what my setup looks like :
 
-![sensor_setup_guardian](/img/FBT%20Guide/sensor_setup_guardian_setup.png)  
+![sensor_setup_guardian](img/FBT%20Guide/sensor_setup_guardian_setup.png)  
 *By the way, please do not listen to the software's placement recommendation as they aren't adapted to what we want to do.*
 
 Take your time and adjust everything to have the best setup possible. 
@@ -112,9 +112,9 @@ If it does, you can close them and continue the guide.
 - At the top, there should be a blue banner asking you to set up your Rift, click on it.
 - Follow with the setup, as usual (controller pairing, sensor setup, guardian boundary...). You are done with the setup when you reach the dashboard.
 
-![setup_rift_cables](/img/FBT%20Guide/setup_rift_cables.png)
+![setup_rift_cables](img/FBT%20Guide/setup_rift_cables.png)
 
-![Rift_CV1_setuped](/img/FBT%20Guide/Rift_CV1_setuped.png)
+![Rift_CV1_setuped](img/FBT%20Guide/Rift_CV1_setuped.png)
 
 *All of my sensors are in USB 2.0 as otherwise I have USB issues due to my garbage A520 motherboard chipset.*
 
@@ -164,7 +164,7 @@ You have 2 ways to use ODTKRA :
 (skip these steps if you don't want to use your Touch controllers are FBT trackers)
 - Start `ovr_test.exe`
     - You should be greeted by this :
-        ![ovr_test_example](/img/FBT%20Guide/ovr_test_example.png)
+        ![ovr_test_example](img/FBT%20Guide/ovr_test_example.png)
 
 - Enable `Controller are Trackers/Objects`, and if you want to use the headset as a tracker, enable `HMD as Trackers/Object`.
 - Set `Prediction latency (ms)` to `0.0`.
@@ -184,7 +184,7 @@ SteamVR (with your main headset) -> Space Calibrator -> Meta Horizon Link (this 
 - At the top right, select one of your Rift CV1 touch controllers (first one is the left one, second one is the right one).
 - Select `Slow` or `Very Slow` speed.
 - Grab both of them in one hand :  
-![2_touch_grabbed](/img/FBT%20Guide/2_touch_grabbed.png)
+![2_touch_grabbed](img/FBT%20Guide/2_touch_grabbed.png)
 - Click on `Start Calibration`.
 - Now slowly do 8-pattern (or ∞-pattern) figures in the air during the calibration ends.
     - Those figures should be big, and you should move around a bit in your room while doing it.
