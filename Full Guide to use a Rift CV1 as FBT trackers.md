@@ -186,6 +186,7 @@ SteamVR (with your main headset) -> Space Calibrator -> Meta Horizon Link (this 
 - Select `Slow` or `Very Slow` speed.
 - Grab both of them in one hand :  
 <img src="img/FBT%20Guide/2_touch_grabbed.png" width="300">
+
 - Click on `Start Calibration`.
 - Now slowly do 8-pattern (or ∞-pattern) figures in the air during the calibration ends.
     - Those figures should be big, and you should move around a bit in your room while doing it.
