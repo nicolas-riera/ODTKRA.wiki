@@ -81,7 +81,7 @@ I will include a few examples here, mostly taken from Driver4VR's discord :
 | Image | Source |
 | :---: | :--- |
 | <img src="img/FBT%20Guide/Touch%20attachments/1.jpg" width="120"> | .casserole |
-| <img src="img/FBT%20Guide/Touch%20attachments/2.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/6.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/3.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/4.png" width="120"> | litesubspace |
+| <img src="img/FBT%20Guide/Touch%20attachments/2.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/6.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/3.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/4.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/22.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/23.png" width="120"> | litesubspace <br> <br> *Personal tip : "Zipties are the way to go if you don't have/don't want to use laces, what you are seeing took just 2 zipties per foot (and they can still slip on/off), hip is 3 and you can loosen/tighten the belt as you see fit." "Having the belt on a proper pair of pants/shorts keeps the rotation even more locked in."*|
 | <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/9.jpg" width="120"> | omyf |
 | <img src="img/FBT%20Guide/Touch%20attachments/7.jpg" width="120"> | fiddlestyx. |
 | <img src="img/FBT%20Guide/Touch%20attachments/8.png" width="120"> | milkgalaxy |
