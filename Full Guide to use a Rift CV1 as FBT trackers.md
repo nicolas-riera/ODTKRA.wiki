@@ -112,7 +112,7 @@ Be careful if you plan to do any hardware modification to the controllers.
 - [Oculus Touch Steam Link](https://github.com/mm0zct/Oculus_Touch_Steam_Link/releases/latest).
 - [Space Calibrator](https://store.steampowered.com/app/3368750/Space_Calibrator/) (download the Steam version).
 
-### <u>Set up SteamVR</u>
+### <u>Set up SteamVR and Space Calibrator</u>
 
 Make sure SteamVR and Space Calibrator are both working with your main headset before continuing.
 
@@ -133,7 +133,19 @@ If it does, you can close them and continue the guide.
 
 *Pro tip : if your headset is like mine and has broken screens, go in `C:\Program Files\Meta Horizon\Support\oculus-diagnostics` and open `OculusMirror.exe`.
 
-If you have a third Touch controller, don't forget to pair a new device → VR Object.
+If you have a third Touch controller, don't forget to pair a new device → VR Object. 
+
+*Notes about the third controller* :
+- Sleep is disabled when a Touch controller is connected as a VR Object, even after closing everything and turning off your PC. This will cause an INSANE amount of battery drain when the controller is unused as the controller basically fully stays on. <img src="img/FBT%20Guide/HNI_0059.JPG" width="300">
+    - You can either remove the battery, or do the following to bring back sleep :
+        - Put the controller into pairing mode by holding Y + Menu / B + Oculus.
+        - While the while led is bliking, remove the battery.
+        - Put back the battery back into the controller.
+            - When the controller connects to the software again, sleep will be disabled again, and you will have to do those steps each time.
+
+- Sometimes, it may not show up in SteamVR after launching everything.
+    - This seems to be an issue with OculusTouchSteamLink, the only workaround I found is to restart SteamVR.
+
 
 ### <u>Set up Meta Horizon Link</u>
 
