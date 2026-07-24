@@ -137,7 +137,8 @@ If you have a third Touch controller, don't forget to pair a new device → VR O
 
 *Notes about the third controller* :
 - Sleep is disabled when a Touch controller is connected as a VR Object, even after closing everything and turning off your PC. This will cause an INSANE amount of battery drain when the controller is unused as the controller basically fully stays on.  
-<img src="img/FBT%20Guide/HNI_0059.JPG" width="300">  
+<img src="img/FBT%20Guide/HNI_0059.JPG" width="300"> 
+
     - You can either remove the battery, or do the following to bring back sleep :
         - Put the controller into pairing mode by holding Y + Menu / B + Oculus.
         - While the while led is bliking, remove the battery.
