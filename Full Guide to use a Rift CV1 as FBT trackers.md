@@ -78,24 +78,93 @@ There are different ways to attach the controllers on yourself. You can use shoe
 
 I will include a few examples here, mostly taken from Driver4VR's discord :
 
-| Image | Source |
-| :---: | :--- |
-| <img src="img/FBT%20Guide/Touch%20attachments/1.jpg" width="120"> | .casserole |
-| <img src="img/FBT%20Guide/Touch%20attachments/2.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/6.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/3.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/4.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/22.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/23.png" width="120"> | litesubspace <br> <br> *Personal tip : "Zipties are the way to go if you don't have/don't want to use laces, what you are seeing took just 2 zipties per foot (and they can still slip on/off), hip is 3 and you can loosen/tighten the belt as you see fit." "Having the belt on a proper pair of pants/shorts keeps the rotation even more locked in."*|
-| <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/9.jpg" width="120"> | omyf |
-| <img src="img/FBT%20Guide/Touch%20attachments/7.jpg" width="120"> | fiddlestyx. |
-| <img src="img/FBT%20Guide/Touch%20attachments/8.png" width="120"> | milkgalaxy |
-| <img src="img/FBT%20Guide/Touch%20attachments/11.jpg" width="120"> | ruevr. |
-| <img src="img/FBT%20Guide/Touch%20attachments/12.jpg" width="120"> | _vickers_ |
-| <img src="img/FBT%20Guide/Touch%20attachments/13.jpg" width="120"> | pixel4441 |
-| <img src="img/FBT%20Guide/Touch%20attachments/10.jpg" width="120"> | lillilkg |
-| <img src="img/FBT%20Guide/Touch%20attachments/14.png" width="120"> | gregdriver |
-| <img src="img/FBT%20Guide/Touch%20attachments/15.png" width="120"> | hexarose |
-| <img src="img/FBT%20Guide/Touch%20attachments/16.png" width="120"> | Myself, nicolas-riera |
-| <img src="img/FBT%20Guide/Touch%20attachments/17.png" width="120"> | m1st1e |
-| <img src="img/FBT%20Guide/Touch%20attachments/18.jpg" width="120"> | mackandelius |
-| <img src="img/FBT%20Guide/Touch%20attachments/19.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/20.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/21.jpg" width="120"> | jpwinks |
-
+<table style="width: 100%;">
+  <thead>
+    <tr>
+      <th style="width: 280px; text-align: center;">Image</th>
+      <th style="text-align: left;">Source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/1.jpg" width="120"></td>
+      <td>.casserole</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="img/FBT%20Guide/Touch%20attachments/2.png" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/6.jpg" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/3.png" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/4.png" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/22.png" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/23.png" width="120">
+      </td>
+      <td>
+        litesubspace<br><br>
+        <em>Personal tip : "Zipties are the way to go if you don't have/don't want to use laces, what you are seeing took just 2 zipties per foot (and they can still slip on/off), hip is 3 and you can loosen/tighten the belt as you see fit." "Having the belt on a proper pair of pants/shorts keeps the rotation even more locked in."</em>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="img/FBT%20Guide/Touch%20attachments/5.png" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/9.jpg" width="120">
+      </td>
+      <td>omyf</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/7.jpg" width="120"></td>
+      <td>fiddlestyx.</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/8.png" width="120"></td>
+      <td>milkgalaxy</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/11.jpg" width="120"></td>
+      <td>ruevr.</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/12.jpg" width="120"></td>
+      <td>_vickers_</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/13.jpg" width="120"></td>
+      <td>pixel4441</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/10.jpg" width="120"></td>
+      <td>lillilkg</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/14.png" width="120"></td>
+      <td>gregdriver</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/15.png" width="120"></td>
+      <td>hexarose</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/16.png" width="120"></td>
+      <td>Myself, nicolas-riera</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/17.png" width="120"></td>
+      <td>m1st1e</td>
+    </tr>
+    <tr>
+      <td align="center"><img src="img/FBT%20Guide/Touch%20attachments/18.jpg" width="120"></td>
+      <td>mackandelius</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="img/FBT%20Guide/Touch%20attachments/19.jpg" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/20.jpg" width="120"><br>
+        <img src="img/FBT%20Guide/Touch%20attachments/21.jpg" width="120">
+      </td>
+      <td>jpwinks</td>
+    </tr>
+  </tbody>
+</table>
 
 Be careful if you plan to do any hardware modification to the controllers.
 
