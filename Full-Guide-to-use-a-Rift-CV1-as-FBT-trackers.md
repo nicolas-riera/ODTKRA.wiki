@@ -9,7 +9,7 @@ You can follow this guide if you just want to use them as controllers in SteamVR
 What you need : 
 
 - An **Oculus Rift CV1 headset**.
-    - It has to work enough to be detected by Meta Horizon Link and be able to be tracked by the sensors (otherwise you can't do the sensor setup).
+    - It has to work enough to be detected by Meta Horizon Link and be able to be tracked by the sensors (otherwise you can't do the sensor setup and/or you may have tracking issues).
 
 - At least **2 Touch Controllers**, one left and one right.
     - A **third one** is recommended to have a full 3 points full body tracking, and it can be either a left or right controller.
