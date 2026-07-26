@@ -106,9 +106,9 @@ Be careful if you plan to do any hardware modification to the controllers.
 
 - [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) (obviously).
 - [Meta Horizon Link](https://oculus.com/setup).
+    - **IMPORTANT : Meta Horizon Link has to be installed in the default path (`C:\Program Files\Meta Horizon`) for this guide to work.**
 - [OculusDash-ODTKRA Switcher](https://github.com/nicolas-riera/OculusDash-ODTKRA_Switcher/releases/latest).
     - The switcher will come in handy, as you need OculusDash to do the sensor setup and having ODTKRA as OculusDash will make it start automatically and prevent the headset from rendering anything.
-    - **IMPORTANT : Meta Horizon Link has to be installed in the default path (`C:\Program Files\Meta Horizon`) for the switcher and ODTKRA to work.**
 - [Oculus Touch Steam Link](https://github.com/mm0zct/Oculus_Touch_Steam_Link/releases/latest).
 - [Space Calibrator](https://store.steampowered.com/app/3368750/Space_Calibrator/) (download the Steam version).
 
