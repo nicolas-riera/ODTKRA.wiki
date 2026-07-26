@@ -8,8 +8,8 @@ This program was originally made to use it along [mm0zct's Oculus Touch Steam Li
 
 This wiki currently has 2 pages :
 
-- [Basic usage](/Basic%20Usage.md) of the program.
-- A [full guide to use your Rift CV1 as FBT trackers](/Full%20Guide%20to%20use%20a%20Rift%20CV1%20as%20FBT%20trackers.md) (or as controllers).
+- [Basic usage](/Basic-Usage.md) of the program.
+- A [full guide to use your Rift CV1 as FBT trackers](/Full-Guide-to-use-a-Rift-CV1-as-FBT-trackers) (or as controllers).
 
 # Why ODTKRA??
 
