@@ -187,12 +187,11 @@ You have 2 ways to use ODTKRA :
                     └── ovr_test.exe
         ```
 
-(skip these steps if you don't want to use your Touch controllers as FBT trackers)
 - Start `ovr_test.exe`
     - You should be greeted by this :  
         <img src="img/FBT%20Guide/ovr_test_example.png" width="300">
 
-- Enable `Controller are Trackers/Objects`, and if you want to use the headset as a tracker, enable `HMD as Trackers/Object`.
+- Enable `Controller are Trackers/Objects`, and if you want to use the headset as a tracker, enable `HMD as Trackers/Object`. *(skip this step if you don't want to use your Touch controllers as FBT trackers)* 
 - Set `Prediction latency (ms)` to `0.0`.
     - You can adjust this value as you may want, but I find `0.0` to be good.
 - Close the window when done.
