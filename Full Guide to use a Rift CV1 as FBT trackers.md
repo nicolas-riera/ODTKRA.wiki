@@ -76,6 +76,8 @@ This step alone won't be enough to keep the headset awake as it will be stationa
 
 There are different ways to attach the controllers on yourself. You can use shoes, belts or even Vive tracker straps.
 
+For the feet controllers, you can get the Rebuff Reality Meta Quest Trackstraps (made for Dance Dash) from [their official store](https://www.rebuffreality.com/products/meta-quest-2-trackstraps-set). There isn't any hip strap, so you'll have to find a way.
+
 I will include a few examples here, mostly taken from Driver4VR's discord :
 
 | Image | Source |
@@ -95,6 +97,7 @@ I will include a few examples here, mostly taken from Driver4VR's discord :
 | <img src="img/FBT%20Guide/Touch%20attachments/17.png" width="120"> | m1st1e |
 | <img src="img/FBT%20Guide/Touch%20attachments/18.jpg" width="120"> | mackandelius |
 | <img src="img/FBT%20Guide/Touch%20attachments/19.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/20.jpg" width="120"> <br> <img src="img/FBT%20Guide/Touch%20attachments/21.jpg" width="120"> | jpwinks |
+| <img src="img/FBT%20Guide/Touch%20attachments/24.jpg" width="120"> | dufvr |
 
 *Tip from litesubspace : "Zipties are the way to go if you don't have/don't want to use laces, [it] took just 2 zipties per foot (and they can still slip on/off), hip is 3 and you can loosen/tighten the belt as you see fit." "Having the belt on a proper pair of pants/shorts keeps the rotation even more locked in."*
 
