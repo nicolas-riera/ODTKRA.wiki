@@ -76,7 +76,7 @@ This step alone won't be enough to keep the headset awake as it will be stationa
 
 There are different ways to attach the controllers on yourself. You can use shoes, belts or even Vive tracker straps.
 
-For the feet controllers, you can get the Rebuff Reality Meta Quest Trackstraps (made for Dance Dash) from [their official store](https://www.rebuffreality.com/products/meta-quest-2-trackstraps-set). There isn't any hip strap, so you'll have to find a way.
+For the feet controllers, you can get the Rebuff Reality Meta Quest Trackstraps (made for Dance Dash) from [their official store](https://www.rebuffreality.com/products/meta-quest-2-trackstraps-set). There isn't any hip strap, so you'll have to find another way to attach your third controller to your hip.
 
 I will include a few examples here, mostly taken from Driver4VR's discord :
 
